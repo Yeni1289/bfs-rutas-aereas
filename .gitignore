@@ -1,0 +1,15 @@
+# Entorno virtual
+.venv/
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Scripts de ejecucion local (Windows)
+ejecutar_consola.ps1
+ejecutar_web.ps1
+
+# Archivos de prueba
+verificar_rutas.py
+Hola.py
